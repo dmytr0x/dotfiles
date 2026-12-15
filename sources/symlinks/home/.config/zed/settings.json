@@ -24,15 +24,18 @@
   },
   // Markdown
   "markdown_preview": {
-    "font_family": "FiraCode Nerd Font",
+    // "font_family": "FiraCode Nerd Font",
+    "font_family": "BlexMono Nerd Font Mono",
     "font_size": 12.5,
     "limit_content_width": false
   },
 
   // ==================== Fonts ====================
-  "ui_font_family": ".ZedMono",
-  "ui_font_size": 14.0,
-  "buffer_font_family": "FiraCode Nerd Font",
+  // "ui_font_family": ".ZedMono",
+  "ui_font_family": "BlexMono Nerd Font Mono",
+  "ui_font_size": 13.5,
+  // "buffer_font_family": "FiraCode Nerd Font",
+  "buffer_font_family": "BlexMono Nerd Font Mono",
   "buffer_font_size": 12.5,
   "buffer_font_weight": 400,
   "buffer_line_height": { "custom": 1.4 },
@@ -222,7 +225,8 @@
   // ==================== Terminal ====================
   "terminal": {
     "starts_open": false,
-    "font_family": "FiraCode Nerd Font",
+    // "font_family": "FiraCode Nerd Font",
+    "font_family": "BlexMono Nerd Font Mono",
     "font_weight": 400,
     "font_size": 12.5,
     "cursor_shape": "bar",
