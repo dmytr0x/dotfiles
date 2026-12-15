@@ -1,6 +1,7 @@
 # Fonts
 cask "font-fira-code"
 cask "font-fira-code-nerd-font"
+cask "font-blex-mono-nerd-font"
 
 # GIT client
 cask "fork"
