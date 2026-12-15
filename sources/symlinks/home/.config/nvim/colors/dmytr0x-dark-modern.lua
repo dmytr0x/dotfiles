@@ -278,25 +278,6 @@ local groups = {
   TelescopeResultsComment = { fg = c.fg_muted },
   TelescopePreviewLine = { bg = c.element_active },
   TelescopePreviewMatch = { fg = c.match, bg = c.search, bold = true },
-
-  -- Snacks Picker
-  SnacksPickerPreview = { fg = c.fg, bg = c.bg },
-  SnacksPickerPreviewTitle = { fg = c.accent, bg = c.surface },
-  SnacksPickerListCursorLine = { bg = c.element_active },
-  SnacksPickerMatch = { fg = c.accent },
-  SnacksPickerDir = { fg = c.fg_muted },
-  SnacksPickerPathHidden = { fg = c.line_number },
-  SnacksPickerPathIgnored = { fg = c.line_number },
-  SnacksPickerUnselected = { fg = c.fg_muted },
-  SnacksPickerTotals = { fg = c.fg_muted },
-  SnacksPickerComment = { fg = c.fg_muted },
-  SnacksPickerDesc = { fg = c.fg_muted },
-  SnacksPickerLink = { fg = c.link },
-  SnacksPickerPrompt = { fg = c.keyword },
-  SnacksPickerKeymapRhs = { fg = c.fg_muted },
-  SnacksPickerBufFlags = { fg = c.fg_muted },
-  SnacksPickerGitStatusUntracked = { fg = c.line_number },
-  SnacksPickerGitStatusIgnored = { fg = c.line_number },
 }
 
 for name, spec in pairs(groups) do
