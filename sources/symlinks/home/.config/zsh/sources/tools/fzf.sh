@@ -132,7 +132,7 @@ fzf-edit-popular() {
     fzf \
     --header="Edit popular file/directory" \
     --ansi \
-    --bind="enter:become(\$EDITOR {1})"
+    --bind 'enter:become($EDITOR -- {})'
 }
 alias ffc='fzf-edit-popular'
 # }
