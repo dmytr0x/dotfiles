@@ -4,7 +4,7 @@
       "key" : "t",
       "label" : "Terminal",
       "type" : "application",
-      "value" : "/Applications/Rex Beta.app"
+      "value" : "/Applications/Rex.app"
     },
     {
       "key" : "e",
@@ -23,6 +23,12 @@
       "label" : "Improver",
       "type" : "application",
       "value" : "/Applications/Improver.app"
+    },
+    {
+      "key" : "b",
+      "label" : "Browser",
+      "type" : "application",
+      "value" : "/Applications/Zen.app"
     }
   ],
   "type" : "group"
