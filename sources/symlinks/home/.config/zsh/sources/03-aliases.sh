@@ -24,6 +24,40 @@ mkcd() {
   mkdir -p -- "$1" && cd -- "$1"
 }
 
+# Claude Code
+__cc_base() {
+  local model="$1"
+  shift
+
+  claude \
+    --model "$model" \
+    --permission-mode=auto \
+    --append-system-prompt-file <(
+      printf '\n\n'
+      cat ~/dotfiles/sources/artifacts/agents/general-system-prompt.md
+    ) \
+    "$@"
+}
+__cc_haiku_base()  { __cc_base "haiku" "$@" }
+__cc_sonnet_base() { __cc_base "claude-sonnet-5-6" "$@" }
+__cc_opus_base()   { __cc_base "opus" "$@" }
+# __cc_fabel_base()  { __cc_base "claude-fable-5-2[1m]" "$@" }
+# haiku
+alias cchh="clear && __cc_haiku_base --effort high"
+alias cchx="clear && __cc_haiku_base --effort xhigh"
+alias cch="cchh"
+# sonnet
+alias ccsm="clear && __cc_sonnet_base --effort medium"
+alias ccsh="clear && __cc_sonnet_base --effort high"
+alias ccs="ccsm"
+# opus
+alias ccol="clear && __cc_opus_base --effort low"
+alias ccom="clear && __cc_opus_base --effort medium"
+alias ccoh="clear && __cc_opus_base --effort high"
+alias ccox="clear && __cc_opus_base --effort xhigh"
+alias cco="ccom"
+# -------
+
 # Setup partial parameters
 alias lazygit="lazygit --use-config-dir=$HOME/.config/lazygit"
 alias lg="lazygit"
