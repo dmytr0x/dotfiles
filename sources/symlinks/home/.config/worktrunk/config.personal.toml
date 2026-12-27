@@ -25,7 +25,7 @@ columns = ["branch", "status", "working-diff", "ahead-behind", "branch-diff", "s
 
 # LLM commit messages for `wt step commit`, `wt step squash`, and `wt merge`.
 [commit.generation]
-command = "codex exec --model gpt-6-luna -c model_reasoning_effort=xhigh --sandbox read-only --ephemeral --color never -"
+command = "claude -p --no-session-persistence --model=claude-haiku-5-5 --effort=high --tools='' --safe-mode --setting-sources='user' --system-prompt=''"
 
 template-append = """
 - Use Conventional Commits: `type(scope): description` (scope is optional)
