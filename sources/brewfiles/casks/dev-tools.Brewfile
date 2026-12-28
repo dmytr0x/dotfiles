@@ -6,8 +6,8 @@ cask "font-blex-mono-nerd-font"
 # GIT client
 cask "fork"
 
-# System monitor for the menu bar
-cask "stats"
+# Git GUI
+cask "gitcomet"
 
 # Multiplayer code editor
 cask "zed"
@@ -20,3 +20,10 @@ cask "hammerspoon"
 
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
+
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
+
+# Fast, native, multi-engine database client
+tap "ShayanAbbas1/dbdelve", trusted: true
+cask "ShayanAbbas1/dbdelve/dbdelve"

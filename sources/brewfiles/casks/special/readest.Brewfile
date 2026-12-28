@@ -1,0 +1,2 @@
+# Ebook reader
+cask "readest"
