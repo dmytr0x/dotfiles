@@ -4,8 +4,8 @@ brew "curl"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 
-# Post-modern modal text editor
-brew "helix"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
 
 # Blazing fast terminal file manager written in Rust, based on async I/O
 brew "yazi"

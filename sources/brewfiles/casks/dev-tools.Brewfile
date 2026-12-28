@@ -24,6 +24,9 @@ cask "obsidian"
 # Terminal multiplexer with persistent sessions
 cask "rex-app"
 
+# Anthropic's official Claude AI desktop app
+cask "claude"
+
 # Fast, native, multi-engine database client
 tap "ShayanAbbas1/dbdelve", trusted: true
 cask "ShayanAbbas1/dbdelve/dbdelve"

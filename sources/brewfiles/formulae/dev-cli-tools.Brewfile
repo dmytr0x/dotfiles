@@ -70,6 +70,9 @@ brew "worktrunk"
 # OpenAI's coding agent that runs in your terminal
 brew "codex"
 
+# Anthropic's coding agent that runs in your terminal, latest release
+cask "claude-code@latest"
+
 # GitHub command-line tool
 brew "gh"
 
