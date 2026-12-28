@@ -236,6 +236,11 @@ tasks:
     cmds:
       - caffeinate -i {{.COMMAND}}
 
+  claude:show-usage-limits:
+    desc: "Claude: Show the Claude Code usage limits"
+    cmds:
+      - claude -p "/usage" --no-session-persistence
+
   worktrunk:merge-source-branch-into-destination-without-squash:
     desc: "Worktrunk: Merge the source branch into the destination without squashing"
     requires:
