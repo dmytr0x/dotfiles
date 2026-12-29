@@ -65,4 +65,18 @@ rex.action{
   end,
 }
 
+rex.action{
+  name  = "floating_shell",
+  title = "Open Floating Shell",
+  run   = function()
+    -- x, y, width, height as window fractions
+    local r, err = rex.session.new_layer{ bounds = { 0.05, 0.05, 0.9, 0.9 }, focus = true, layout = { block = {
+      flavor = "com.superlogical.terminal.shell",
+      options = { cwd = pane_cwd() },
+    } } }
+    if not r then error(err, 0) end
+  end,
+}
+
 rex.bind("cmd+shift+e", "favorites")
+rex.bind("cmd+shift+;", "floating_shell")
