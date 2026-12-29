@@ -20,6 +20,7 @@ target_directories = [
   "home/.config/mise",
   "home/.config/nvim",
   "home/.config/opencode",
+  "home/.config/rex",
   "home/.config/ripgrep",
   "home/.config/starship",
   "home/.config/wezterm",
