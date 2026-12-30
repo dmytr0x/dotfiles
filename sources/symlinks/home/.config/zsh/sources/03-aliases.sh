@@ -115,12 +115,6 @@ alias pif='clear && pi --model "openai-codex/gpt-5.6-luna" --thinking high "$@"'
 alias pim='clear && pi --model "openai-codex/gpt-5.6-sol" --thinking low "$@"'
 alias pis='clear && pi --model "openai-codex/gpt-5.6-sol" --thinking high "$@"'
 
-# herdr
-hrd() {
-  local session="${1:-default}"
-  herdr-workspaces.py "$session" "$HOME/herdr-default-workspaces.txt"
-}
-
 # worktrunk
 alias wsc="wt switch --create"
 #  commit all changes
